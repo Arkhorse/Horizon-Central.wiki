@@ -1,1 +1,0 @@
-# Welcome to the Mod Organizer 2 Horizon help page
