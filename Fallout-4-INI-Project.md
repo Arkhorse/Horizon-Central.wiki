@@ -3,7 +3,7 @@ All content is in `Fallout4Custom.ini` unless otherwise stated
 
 ## INI Syntax
 INI syntax requires that everything be in "blocks". These are named using square brackets (`[]`). The INI's are sorted so the Booleans (`b`) are first, then Floats (`f`), Integers (`i`), Strings (`s`) then something that uses `u`. I dont know what `u` is.
-
+## INI
 ```ini
 [Archive]
 bInvalidateOlderFiles=1
