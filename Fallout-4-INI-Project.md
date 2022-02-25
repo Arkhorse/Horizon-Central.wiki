@@ -1,27 +1,22 @@
-# This page is dedicated to my ini project
+# This page is dedicated to my INI project
 All content is in `Fallout4Custom.ini` unless otherwise stated
+
+## INI Syntax
+INI syntax requires that everything be in "blocks". These are named using square brackets (`[]`). The INI's are sorted so the Booleans (`b`) are first, then Floats (`f`), Integers (`i`), Strings (`s`) then something that uses `u`. I dont know what `u` is.
+
 ```ini
 [Archive]
 bInvalidateOlderFiles=1
 sResourceDataDirsFinal=
 
 [Display]
-# Booleans
 bComputeShaderDeferredTiledLighting=0
 bPrecipitationOcclusion=1
 bSinglePassDirShadow=1
-# Floats
-
 fBlendSplitDirShadow=96.0000
 fDirShadowDistance=8000.0000
-# Integers
-
 iPresentInterval=0
-# Strings
-
 sAntiAliasing=FXAA
-
-# U (?)
 uPipboyTargetHeight=1400
 uPipboyTargetWidth=1752
 
