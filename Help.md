@@ -1,5 +1,5 @@
 # Seeking Help on the Discord?
-On the Horizon Discord you can get help in the `#help-and-strategy` channel. Normally you will be asked to provide the `loadorder.txt` file so the people helping can see if any mods are causing your issue. If your getting a crash to desktop (CTD), the people helping you will also ask for a Buffout 4 crash log
+On the Horizon Discord you can get help in the `#help-and-strategy` channel. Normally you will be asked to provide the `loadorder.txt` file so the people helping can see if any mods are causing your issue. Please upload this file directly to Discord, without using any third party file sharing (like pastebin). If your getting a crash to desktop (CTD), the people helping you will also ask for a Buffout 4 crash log
 ## How to find `loadorder.txt` and `modlist.txt`
 ### Mod Organizer 2
 First you need to open the folder button
