@@ -1,6 +1,7 @@
 Welcome to the Horizon-Central wiki!
 # List of current Horizon Patches:
 * [Greb's Horizon Patches](https://www.nexusmods.com/fallout4/mods/46958)
+* [Horizon - Comprehensive Power Armor Merge](https://www.nexusmods.com/fallout4/mods/31657)
 * [Starguard Horizon Patches](https://www.nexusmods.com/fallout4/mods/36213)
 * [v1.88 Horizon Weapon Patches](https://www.nexusmods.com/fallout4/mods/39320)
 * [Horizon - Weapon Patches](https://www.nexusmods.com/fallout4/mods/44729)
