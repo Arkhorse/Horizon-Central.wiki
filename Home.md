@@ -7,4 +7,4 @@ Welcome to the Horizon-Central wiki!
 * [Horizon - Weapon Patches](https://www.nexusmods.com/fallout4/mods/44729)
 * [Chrislor's Weapons Horizon Patches](https://www.nexusmods.com/fallout4/mods/36618)
 * [Chrislor's Armors and Clothes Horizon Patches](https://www.nexusmods.com/fallout4/mods/37881)
-* [Horizon Discord Mod Patch's](https://docs.google.com/spreadsheets/d/1rcSjf9cjxQl-prOiUzQi9T-eDYdZAbkfeAJBPalTIl8)
+* [Horizon 1.8 Beta 7 Discord Mod Patches](https://docs.google.com/spreadsheets/d/1rcSjf9cjxQl-prOiUzQi9T-eDYdZAbkfeAJBPalTIl8)
