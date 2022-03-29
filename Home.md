@@ -1,5 +1,10 @@
 Welcome to the Horizon-Central wiki!
-# List of current Horizon Patches:
+
+Current Horizon Version: 1.8.7
+
+***
+
+## List of current Horizon Patches:
 * [Greb's Horizon Patches](https://www.nexusmods.com/fallout4/mods/46958)
 * [Horizon - Comprehensive Power Armor Merge](https://www.nexusmods.com/fallout4/mods/31657)
 * [Starguard Horizon Patches](https://www.nexusmods.com/fallout4/mods/36213)
