@@ -55,8 +55,8 @@ There should be quite a bit of data in there. If there is nothing, the log doesn
 * <code>~\Fallout 4\f4se_1_10_163.dll</code>
 * <code>~\Fallout 4\f4se_steam_loader.dll</code>
 * <code>~\Fallout 4\f4se_loader.exe</code>
-* <code>~\Fallout 4\Data\Scripts\*.pex</code>
-* <code>~\Fallout 4\Data\Scripts\Source\User\*.psc</code>
+* <code>~\Fallout 4\Data\Scripts\ *.pex</code>
+* <code>~\Fallout 4\Data\Scripts\Source\User\ *.psc</code>
 ### Buffout 4
 * <code>~\Fallout 4\tbbmalloc.dll</code>
 * <code>~\Fallout 4\F4SE\Plugins\Buffout4.dll</code>
